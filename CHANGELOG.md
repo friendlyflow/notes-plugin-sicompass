@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.6
+
+- On Windows the plugin needs no Visual C++ Redistributable any more: the C runtime is built into it.
+- The description says what notes is, a hierarchy you write in, where it said a tree of lists.
+- Dependencies updated.
+
 ## 0.4.5
 
 - A note reads as you typed it, whatever it looks like.
