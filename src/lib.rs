@@ -692,7 +692,7 @@ impl Plugin for NotesProvider {
         }
         if old.is_empty() {
             // A create. The app's convention, shared with the file browser: a
-            // trailing colon (from typing `name:` or `+name`) asks for
+            // trailing colon (from typing `name:`) asks for
             // something with children.
             let typed = _new.to_owned();
             let (text, is_branch) = match typed.strip_suffix(':') {
