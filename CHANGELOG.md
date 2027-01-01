@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- The first row of every list is its meta now (it was called header). It is hidden until you press `m`, and `m` hides it again, also from inside it. A list with nothing in it yet shows `i`, where you type the first line.
+- Each list's file on disk is `.meta` now. A `.header` from before is not read, so rename those files before you update, or set the visibility of your notes again.
+
 ## 0.4.6
 
 - On Windows the plugin needs no Visual C++ Redistributable any more: the C runtime is built into it.
