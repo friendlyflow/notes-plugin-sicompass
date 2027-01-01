@@ -25,7 +25,8 @@ Cloud sync is off until you turn it on, in Settings, under notes. With it on,
 a row at the top of your notes says where your subscription stands, and your
 notes stay the same on every computer you turn it on for. A few seconds after
 you stop typing, and once a minute otherwise, Sicompass sends your changes to
-the Sicompass Cloud server and brings in the changes you made elsewhere.
+the Sicompass Cloud server and brings in the changes you made elsewhere. It does
+so from the moment you open notes, not while it is only in the list of programs.
 
 Every note has a hash, shown in its meta, that changes whenever anything
 in it changes. That is how Sicompass and the server know which notes are out
@@ -37,7 +38,7 @@ Cloud sync is part of Sicompass Cloud, which you buy and redeem in the Store,
 under tiers. Without it your notes work exactly the same, and are only not
 synced. After a subscription ends, sync keeps running for 14 more days.
 
-On a new computer, turn cloud sync on, and your notes arrive. Sync with the
+On a new computer, turn cloud sync on and open notes, and your notes arrive. Sync with the
 cloud now, in the command palette, does it at once.
 
 ## Install
